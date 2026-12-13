@@ -6,8 +6,8 @@ var Cat = require('./models/cat.js').Cat
 
 
 var cat = new Cat({
-   title: "Коржик",
-   nick: "korzhik",
+   title: "Premier Pro",
+   nick: "pr_pro",
 })
 
 
